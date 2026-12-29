@@ -1,15 +1,17 @@
 [
   {
-    "listing": "/blog.html",
+    "listing": "/index.html",
     "items": [
+      "/posts/LOYD_VS_DORSEY.html",
       "/posts/EXPECTED_POINTS.html",
       "/posts/E2025_OFF_ARCHETYPES.html",
       "/posts/E2025_F4_SFs.html"
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/blog.html",
     "items": [
+      "/posts/LOYD_VS_DORSEY.html",
       "/posts/EXPECTED_POINTS.html",
       "/posts/E2025_OFF_ARCHETYPES.html",
       "/posts/E2025_F4_SFs.html"
