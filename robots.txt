@@ -1,1 +1,7 @@
+User-agent: Twitterbot
+Allow: /
+
+User-agent: *
+Allow: /
+
 Sitemap: https://jtsoug.github.io/HoopStatsEU/sitemap.xml
